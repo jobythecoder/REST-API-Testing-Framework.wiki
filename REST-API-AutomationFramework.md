@@ -4,5 +4,5 @@ Here I have a simple Rest Testing Framework in Java and TestNG that could be use
 
 ![](https://seleniumbycharan.files.wordpress.com/2016/07/2318-withapiarchitecture.png)
 
-# Rest Testing Framework Overview
+## Rest Testing Framework Overview
 The framework should be able to execute the basic REST operations (GET, POST, PUT, PATCH, DELETE) and perform the validations on the code, message, headers and body of the response.
